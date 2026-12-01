@@ -1062,13 +1062,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ailish26/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
-![LeetCode Stats](https://leetcard.jacoblin.cool/Ailish?theme=light&font=Charmonman)
+
 ### 🧩 LeetCode Progress
 
-![Solved](https://img.shields.io/badge/Solved-262-orange?logo=leetcode)
-![Easy](https://img.shields.io/badge/Easy-93-brightgreen)
-![Medium](https://img.shields.io/badge/Medium-127-yellow)
-![Hard](https://img.shields.io/badge/Hard-42-red)
+![Solved](https://img.shields.io/badge/Solved-278-orange?logo=leetcode)
+![Easy](https://img.shields.io/badge/Easy-96-brightgreen)
+![Medium](https://img.shields.io/badge/Medium-135-yellow)
+![Hard](https://img.shields.io/badge/Hard-47-red)
 
 | Difficulty | Solved |
 |---|---|
